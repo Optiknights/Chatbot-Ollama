@@ -1,0 +1,6 @@
+node_mdules/
+.venv/ venv/ __pycache__/ .env
+.venv/
+venv/
+__pycache__/
+.env
